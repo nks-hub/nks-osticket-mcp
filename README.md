@@ -1,6 +1,6 @@
 # NKS osTicket MCP
 
-[![Version](https://img.shields.io/badge/version-1.3.0-orange.svg)](CHANGELOG.md)
+[![npm](https://img.shields.io/npm/v/@nks-hub/osticket-mcp.svg)](https://www.npmjs.com/package/@nks-hub/osticket-mcp)
 [![Node.js](https://img.shields.io/badge/Node.js-18+-339933.svg?logo=node.js&logoColor=white)](#requirements)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6.svg?logo=typescript&logoColor=white)](tsconfig.json)
 [![MCP](https://img.shields.io/badge/MCP-stdio-111827.svg)](https://modelcontextprotocol.io/)
@@ -30,6 +30,14 @@ It talks to the companion [NKS osTicket API plugin](https://github.com/nks-hub/n
 
 ## Installation
 
+Run it straight from npm, no install step needed:
+
+```bash
+npx -y @nks-hub/osticket-mcp
+```
+
+Or build from source:
+
 ```bash
 git clone https://github.com/nks-hub/nks-osticket-mcp.git
 cd nks-osticket-mcp
@@ -58,8 +66,8 @@ Add to your MCP server configuration:
 {
   "mcpServers": {
     "osticket": {
-      "command": "node",
-      "args": ["/absolute/path/to/nks-osticket-mcp/dist/index.js"],
+      "command": "npx",
+      "args": ["-y", "@nks-hub/osticket-mcp"],
       "env": {
         "NKS_OSTICKET_URL": "https://support.example.com/api/nks-osticket.php",
         "NKS_OSTICKET_API_KEY": "your-api-key"

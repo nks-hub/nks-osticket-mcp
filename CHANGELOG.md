@@ -5,6 +5,12 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [1.3.3] - 2026-12-07
+
+### Added
+- Published on npm as `@nks-hub/osticket-mcp`; run it with `npx -y @nks-hub/osticket-mcp`.
+- CI builds every push and publishes tagged releases to npm with provenance.
+
 ## [1.3.2] - 2026-11-24
 
 ### Fixed

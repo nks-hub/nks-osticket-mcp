@@ -1,7 +1,15 @@
 {
   "name": "@nks-hub/osticket-mcp",
-  "version": "1.3.2",
+  "version": "1.3.3",
   "description": "MCP server for osTicket — list, search, get, create, update, reply, delete tickets plus stats, statuses, subtickets and attachments, over a single JSON API.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nks-hub/nks-osticket-mcp.git"
+  },
+  "homepage": "https://github.com/nks-hub/nks-osticket-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/nks-hub/nks-osticket-mcp/issues"
+  },
   "type": "module",
   "bin": {
     "nks-osticket-mcp": "dist/index.js"
@@ -39,5 +47,8 @@
     "@types/node": "^20.19.43",
     "tsx": "^4.19.0",
     "typescript": "^5.6.0"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }
