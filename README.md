@@ -99,6 +99,12 @@ Add to your MCP server configuration:
 
 `attachments` on `osticket_reply_ticket` is a list of `{ "path": "C:/tmp/screenshot.jpg" }`, optionally with `name` and `type`. The server reads each file from its own disk, guesses the MIME type from the extension (jpg, png, gif, webp, pdf, txt, otherwise `application/octet-stream`) and sends it base64-encoded. Attaching files needs plugin 1.3.0 or later; osTicket's maximum file size setting caps each file.
 
+## Glama listing
+
+[nks-hub/nks-osticket-mcp on Glama](https://glama.ai/mcp/servers/nks-hub/nks-osticket-mcp) lists the server's tools and shows its quality score, so you can check what it offers before installing it.
+
+[![nks-hub/nks-osticket-mcp MCP server](https://glama.ai/mcp/servers/nks-hub/nks-osticket-mcp/badges/score.svg)](https://glama.ai/mcp/servers/nks-hub/nks-osticket-mcp)
+
 ## Development
 
 ```bash
@@ -124,6 +130,7 @@ Contributions are welcome! For major changes, please open an issue first.
 
 - 📧 **Email:** dev@nks-hub.cz
 - 🐛 **Bug reports:** [GitHub Issues](https://github.com/nks-hub/nks-osticket-mcp/issues)
+- ⭐ **Stars:** if you use NKS osTicket MCP, a star on GitHub helps other people find it.
 
 ## License
 
