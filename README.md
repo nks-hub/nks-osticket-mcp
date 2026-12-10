@@ -138,11 +138,13 @@ Contributions are welcome! For major changes, please open an issue first.
 - 🐛 **Bug reports:** [GitHub Issues](https://github.com/nks-hub/nks-osticket-mcp/issues)
 - ⭐ **Stars:** if you use NKS osTicket MCP, a star on GitHub helps other people find it.
 
-[![GitHub stars](https://img.shields.io/github/stars/nks-hub/nks-osticket-mcp?style=social)](https://github.com/nks-hub/nks-osticket-mcp/stargazers)
-
 ## License
 
 MIT License — see [LICENSE](LICENSE) for details.
+
+## Star history
+
+[![Star History Chart](https://api.star-history.com/svg?repos=nks-hub/nks-osticket-mcp&type=Date)](https://www.star-history.com/#nks-hub/nks-osticket-mcp&Date)
 
 ---
 
