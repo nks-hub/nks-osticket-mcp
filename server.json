@@ -1,0 +1,50 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.nks-hub/nks-osticket-mcp",
+  "description": "List, search, create, update and reply to osTicket tickets via the NKS osTicket API plugin.",
+  "repository": {
+    "url": "https://github.com/nks-hub/nks-osticket-mcp",
+    "source": "github"
+  },
+  "version": "1.3.4",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@nks-hub/osticket-mcp",
+      "version": "1.3.4",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "NKS_OSTICKET_URL",
+          "description": "URL of the plugin's API entry, ending in /api/nks-osticket.php",
+          "isRequired": true,
+          "isSecret": false
+        },
+        {
+          "name": "NKS_OSTICKET_API_KEY",
+          "description": "osTicket API key bound to the IP this server runs from",
+          "isRequired": true,
+          "isSecret": true
+        },
+        {
+          "name": "NKS_OSTICKET_TIMEOUT_MS",
+          "description": "Request timeout in milliseconds",
+          "isRequired": false,
+          "isSecret": false,
+          "format": "number",
+          "default": "30000"
+        },
+        {
+          "name": "NKS_OSTICKET_REJECT_UNAUTHORIZED",
+          "description": "Set to false to accept self-signed TLS certificates",
+          "isRequired": false,
+          "isSecret": false,
+          "format": "boolean",
+          "default": "true"
+        }
+      ]
+    }
+  ]
+}

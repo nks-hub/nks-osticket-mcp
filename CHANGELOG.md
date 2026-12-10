@@ -5,6 +5,11 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [1.3.4] - 2026-12-10
+
+### Added
+- `mcpName` and `server.json` for the official MCP Registry, and a CI job that publishes the release there after npm. No runtime changes besides the version.
+
 ## [1.3.3] - 2026-12-07
 
 ### Added
