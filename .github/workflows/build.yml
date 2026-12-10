@@ -105,6 +105,22 @@ jobs:
             "$archive"
           tar xzf "$archive" mcp-publisher
 
+      # npm can take a minute to serve a version it has just accepted; the registry rejects the publish until then.
+      - name: Wait for the npm release
+        run: |
+          pkg=$(jq -re .name package.json)
+          ver=$(jq -re .version package.json)
+          for i in $(seq 1 30); do
+            if [ "$(npm view "$pkg@$ver" version 2>/dev/null)" = "$ver" ]; then
+              echo "$pkg@$ver is on npm"
+              exit 0
+            fi
+            echo "Waiting for $pkg@$ver on npm ($i/30)"
+            sleep 10
+          done
+          echo "::error::$pkg@$ver did not appear on npm within 5 minutes"
+          exit 1
+
       - name: Log in to MCP Registry
         run: ./mcp-publisher login github-oidc
 
