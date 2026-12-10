@@ -116,6 +116,12 @@ npm start            # run the compiled server
 
 The project has no automated test suite yet; `npm run type-check` and `npm run build` are the checks. Changes are listed in [CHANGELOG.md](CHANGELOG.md).
 
+### MCP Registry
+
+`server.json` describes this server for the [MCP Registry](https://registry.modelcontextprotocol.io). The `registry` job in `.github/workflows/build.yml` publishes it after the npm release of a `v*` tag and stops if the tag, the `package.json` version and both versions in `server.json` differ.
+
+At the next release, bump the version in `package.json` and both `version` fields in `server.json` together. npm versions up to and including 1.3.3 were published without `mcpName`, so the registry cannot verify them and they cannot be registered.
+
 ## Contributing
 
 Contributions are welcome! For major changes, please open an issue first.
