@@ -83,7 +83,7 @@ Add to your MCP server configuration:
 |---|---|
 | `osticket_list_tickets` | List tickets (filter by status/department, paginated) |
 | `osticket_search_tickets` | Full-text search by subject |
-| `osticket_get_ticket` | One ticket with full message thread |
+| `osticket_get_ticket` | One ticket with full message thread and its custom fields (`customFields`, needs plugin 1.5.0) |
 | `osticket_get_stats` | Total / open / closed / overdue counts |
 | `osticket_list_statuses` | All ticket statuses |
 | `osticket_create_ticket` | Create a ticket |

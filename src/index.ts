@@ -16,7 +16,7 @@ import { loadConfig } from "./config.js";
 import { OsticketClient, OsticketApiError } from "./client.js";
 
 const SERVER_NAME = "nks-osticket-mcp";
-const SERVER_VERSION = "1.3.4";
+const SERVER_VERSION = "1.4.0";
 
 /** One MCP tool bound to a single API action. */
 interface ToolDef {
@@ -94,7 +94,7 @@ const TOOLS: ToolDef[] = [
   {
     name: "osticket_get_ticket",
     description:
-      "Get one ticket with full detail including the message thread. Each thread entry may include an \"attachments\" array (fileId, name, type, size, inline, cid); pass an attachment's numeric fileId to osticket_download_attachment. Provide number or id.",
+      "Get one ticket with full detail including the message thread. Each thread entry may include an \"attachments\" array (fileId, name, type, size, inline, cid); pass an attachment's numeric fileId to osticket_download_attachment. customFields lists the ticket's custom form fields (id, name, label, type, form, value; value is null when empty) and needs plugin 1.5.0. Provide number or id.",
     action: "tickets.get",
     shape: { ...ticketRef },
   },
